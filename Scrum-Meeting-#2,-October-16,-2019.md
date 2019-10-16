@@ -10,3 +10,5 @@ The team used WhatsApp at 12:30 PM to plan a meeting at room 167 in ATEC at 5:00
 6:30 PM : The group met at room #147, the classroom for 4111.
 
 6:32 PM - 8:00 PM: Worked with LucidChart to create use cases for the whole project.
+
+# Total scrum time: 3 hours. 
