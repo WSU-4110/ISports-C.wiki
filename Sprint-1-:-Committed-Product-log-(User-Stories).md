@@ -1,5 +1,5 @@
 ### User story 1
-As a user, I want to be able to sing up, so that I can create a personal in app account. 
+As a user, I want to be able to sign up, so that I can create a personal in app account. 
 
 ### Acceptance Criteria
 * Able to create an in-app Personal Account
