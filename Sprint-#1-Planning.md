@@ -1,8 +1,10 @@
-## Primary Goal
+Primary Goal
+======
 
 The main idea of this Android application is to let users collaborate and enjoy indoors or outdoors sports for recreation, fitness and competing with similar enthusiast players around one's geographical location.
 
-## User Stories
+User Stories
+======
 1.	As a user, I want to be able to sign up, so that I can create a personal in app account. 
 2.	As a user, I want to be able to log in, so that I can use the services provided by the application.
 3.	As a user, I want to be able to log out, so that my personal log in information stays private to me.
@@ -12,7 +14,8 @@ The main idea of this Android application is to let users collaborate and enjoy 
 7.	As a user, I want to be able to choose my payment method for the app, so that I can make in-app purchases.
 8.	As a user, I want to be able to log in with my Facebook account, so that I don’t have to create a new account from different email for the application.
 
-## Tasks
+Tasks
+======
 1. Allow users to register with any email account.
 2.
 3.
