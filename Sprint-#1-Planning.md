@@ -28,7 +28,10 @@ Tasks
 Team Capacity
 ======
 Ayush: 2 hours outside of class every week. 
+
 Abi: 2 hours outside of class every week. 
+
 Daniel: 2 hours outside of class every week. 
+
 Ken: 2 hours outside of class every week. 
 
