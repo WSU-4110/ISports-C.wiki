@@ -17,13 +17,13 @@ User Stories
 Tasks
 ======
 1. Allow users to register with any email account.
-2.
-3.
+2. Create log in form.
+3. Create "log out" option.
 4. Allow user to reset their password.
 5. Create an option to have the application locally store the user's login credentials.
-6.
-7. Allow users to add payment options
-8.
+6. Allow user to show their password.
+7. Allow users to add payment options.
+8. Create "login with Facebook" option.
 
 Team Capacity
 ======
