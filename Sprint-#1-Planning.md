@@ -35,3 +35,8 @@ Daniel: 2 hours outside of class every week.
 
 Ken: 2 hours outside of class every week. 
 
+Sprint 2 Review:
+
+Create an API and have it connect to the server
+Create more unique features such as: Comparison Screen, GPS location, and bringing up Restaurant Menus.
+Implement more detailed options for users in the UI.
