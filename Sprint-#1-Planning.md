@@ -24,3 +24,11 @@ Tasks
 6.
 7. Allow users to add payment options
 8.
+
+Team Capacity
+======
+Ayush: 2 hours outside of class every week. 
+Abi: 2 hours outside of class every week. 
+Daniel: 2 hours outside of class every week. 
+Ken: 2 hours outside of class every week. 
+
