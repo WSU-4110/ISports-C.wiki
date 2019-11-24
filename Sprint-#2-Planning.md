@@ -18,7 +18,7 @@ User Stories
 Tasks
 ======
 9. Create home tab for the system.
-10.Create a tab for bet sports.
+10. Create a tab for bet sports.
 11. Create a function to direct message other users.
 12. Create a search function to allow users to look up specific games created. 
 13. Create a 'game creation' function which allows a user to create a game for a specific sport.
