@@ -5,14 +5,14 @@ The main idea of this sprint is to implement more in app features to make the ap
 
 User Stories
 ======
-9.As a user I want to be able to log in and view active groups of interested sports so that I can join the group and enjoy the sport.
-10.As a user I want to be able to search for groups that has betting system so that I can bet on myself to compete with other players to win some money.
-11.As a user I want to be able to contact other users within a group so that it helps to organize what is expected of each user in the game.
-12.As a user, I want to be able to search for created games so that I can join.
-13.As a user, I want to be able to create a game so that other users can join in and make a full team if needed.
-14.As a user, I want to be able to filter so that I can search created games with time specifications and so on.
-15.As a user I want to be able to find players inside the app so that I can invite them again for next games.
-16.As a user I want to be a able to find sports locations so that I can book the venue or know if it is free.
+9. As a user I want to be able to log in and view active groups of interested sports so that I can join the group and enjoy the sport.
+10. As a user I want to be able to search for groups that has betting system so that I can bet on myself to compete with other players to win some money.
+11. As a user I want to be able to contact other users within a group so that it helps to organize what is expected of each user in the game.
+12. As a user, I want to be able to search for created games so that I can join.
+13. As a user, I want to be able to create a game so that other users can join in and make a full team if needed.
+14. As a user, I want to be able to filter so that I can search created games with time specifications and so on.
+15. As a user I want to be able to find players inside the app so that I can invite them again for next games.
+16. As a user I want to be a able to find sports locations so that I can book the venue or know if it is free.
 Tasks
 ======
 9. Create home tab for the system.
