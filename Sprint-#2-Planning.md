@@ -13,6 +13,8 @@ User Stories
 14. As a user, I want to be able to filter so that I can search created games with time specifications and so on.
 15. As a user I want to be able to find players inside the app so that I can invite them again for next games.
 16. As a user I want to be a able to find sports locations so that I can book the venue or know if it is free.
+
+
 Tasks
 ======
 9. Create home tab for the system.
