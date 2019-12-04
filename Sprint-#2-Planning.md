@@ -12,8 +12,7 @@ User Stories
 13. As a user, I want to be able to create a game so that other users can join in and make a full team if needed.
 14. As a user, I want to be able to filter so that I can search created games with time specifications and so on.
 15. As a user, I want to be able to see the number of users joined in a active game so that I know how many players are in the group.
-16. As a user I want to be a able to find sports locations so that I can book the venue or know if it is free.
-
+16. As a user I want to be a able to view my location inside the application so that I can find out near locations for sports.
 
 Tasks
 ======
@@ -24,7 +23,7 @@ Tasks
 13. Create a 'game creation' function which allows a user to create a game for a specific sport.
 14. Create a tab that allows a user customized sports show up on their page, and whether or not sports are specially-abled. 
 15. Create a function to show users in a joined group.
-16. Create a map feature that allows users to find sports locations around them.
+16. Create a map feature that allows users to locate themselves in the map.
 
 Team Capacity
 ======
