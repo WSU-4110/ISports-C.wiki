@@ -1,0 +1,6 @@
+### Duration: 1 hour & 15 minutes (6:45 pm to 8:00 pm)
+### Locations: Advance Tech Wayne State (Classroom - 145)
+* Shared what every team member had managed to integrate from Sprint 1 into the remade application (30 mins)
+* Shared what every team member had managed to integrate from Sprint 2/3 features (30 mins)
+* Discussed how we would implement remaining features (10 minutes)
+* Planning of next SCRUM meeting.(5 mins)
