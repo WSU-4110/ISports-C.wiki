@@ -23,4 +23,14 @@ The team used Discord, WhatsApp and physical presence for the Scrum meeting. The
 7.	As a user, I want to be able to choose my payment method for the app, so that I can make in-app purchases.
 8.	As a user, I want to be able to log in with my Facebook account, so that I don’t have to create a new account from different email for the application.
 
+| Backlog item	        | Time spent           | Team member |
+| ------------- |:-------------:| -----:|
+| Create Sign-Up.      | 4 hours | Ayush Shrestha |
+| Create Payment Method Options.      | 4 hours      |   Ayush Shrestha |
+| Create Log In. | 4 hours      |    Kenneth Yen |
+| Create 'Sign in with Facebook'| 3 hours      |    Kenneth Yen |
+| Create 'Forgot Password' /Password Recovery | 4 hours      |    Daniel Stojanoski |
+| Create 'Remember Me' | 3 hours      |    Daniel Stojanoski |
+| Create Show Password | 3 hours      |    Abiodun Kayode |
+| Create Log Out | 3 hours      |    Abiodun Kayode |
 
